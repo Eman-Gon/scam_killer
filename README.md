@@ -18,7 +18,7 @@ python app.py
 cd email-sender
 npm start
 
-NOTE
+## **NOTE**
 You may or may not encounter dependency issues. To resolve dependency issues, you may need to run the following in the email-sender folder:
 npm uninstall react react-dom
 npm install react@18 react-dom@18
