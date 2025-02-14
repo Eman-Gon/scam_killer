@@ -7,14 +7,14 @@ AutoPhisher is a phishing email generator and sender built using **Flask (backen
 ## **🚀 Setup Instructions**
 Follow these steps to clone and run the project.
 
-**1️⃣ Clone the Repository**
+## **1️⃣ Clone the Repository**
 git clone https://github.com/YourUsername/AutoPhisher.git
 cd AutoPhish3
 
-**2️⃣ Set Up the Backend (Flask)**
+## **2️⃣ Set Up the Backend (Flask)**
 python app.py
 
-**3️⃣ Set Up the Frontend (React)**
+## **3️⃣ Set Up the Frontend (React)**
 cd email-sender
 npm start
 
