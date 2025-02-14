@@ -8,7 +8,6 @@ AutoPhisher is a phishing email generator and sender built using **Flask (backen
 Follow these steps to clone and run the project.
 
 1️⃣ Clone the Repository
-```bash
 git clone https://github.com/YourUsername/AutoPhisher.git
 cd AutoPhish3
 
